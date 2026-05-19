@@ -1,4 +1,5 @@
-# dominion
+#     dominion-FoundyVTT
+
 Module Dominion : Jeux de pouvoir et Maisons nobles pour Foundry VTT
 
 Ce module permet de jouer à Dominion : Jeux de pouvoir et Maisons nobles sur Foundry VTT et nécessite l'installation du système [Powered by the Apocalypse d'Asacolips](https://github.com/asacolips-projects/pbta).
@@ -42,14 +43,12 @@ On peut clic sur l'oeil à côté du livret pour consulter son contenu. On peut 
 On peut également consulter toutes les étapes d'une création de personnage ou au kit de découverte grâce aux journaux.
 
 
-N'hésitez pas à soutenir cet excellent jeu ! Vous pouvez [mettre 5 étoiles, l'acheter](https://khelren.itch.io/pasion) ou [offrir un café à Khelren](https://ko-fi.com/khelren)
+N'hésitez pas à soutenir cet excellent jeu ! Vous pouvez [mettre 5 étoiles, l'acheter](https://khelren.itch.io/pasion](https://khelren.itch.io/dominion) ou [offrir un café à Khelren](https://ko-fi.com/khelren)
 
 
 ## Installation
 Utiliser ce lien dans la rubique modules de FoundryVTT 
-https://github.com/Chibib/dominion/releases/latest/download/module.json
-
-![image](https://github.com/user-attachments/assets/b587280b-c3e0-470d-a1c4-bb54cb935c40)
+https://github.com/Chibib/dominion-FoundyVTT/releases/latest/download/module.json
 
 
 
@@ -58,12 +57,14 @@ Si vous avez des questions, n'hésitez pas à me contacter
 - Mastodon : https://ludosphere.fr/@Chibi
 
 ## Fonctionnalités
-- Livrets de personnages
-- Feuille pour les PNJ
+- Dignités (Livrets de personnages)
+- Feuille pour les PNJ (Seconds rôles)
+- Feuille lieutenant
+- Livret lieutenant (rôles, manoeuvre)
 - Compendium de toutes les manoeuvres
 - Création de personnage détailllée
 - Les objets peuvent être glissés et déposés depuis les journaux
-- La Rosa Querida et El sabor del Amor
+- Kit de découverte (journaux, pré-tirés, manoeuvres...)
 
 
 ## Prérequis
@@ -71,13 +72,11 @@ Il est nécessaire d'avoir installé le système [Powered by the Apocalypse d'As
 
 ## Licenses 
 
-**Contenu** : Module fanmade. Les textes sont repris de *Pasión de las Pasiones*, traduit et édité par [Khelren](https://khelren.itch.io/) avec son accord. Vous pouvez acheter Pasión de las Pasiones ici : https://khelren.itch.io/pasion
+**Contenu** : Module fanmade. Les textes sont repris de *[Dominion : Jeux de pouvoir et Maisons nobles](https://khelren.itch.io/dominion)](https://khelren.itch.io/dominion)* par [Khelren](https://khelren.itch.io/) avec son accord. Vous pouvez acheter *[Dominion : Jeux de pouvoir et Maisons nobles](https://khelren.itch.io/dominion)](https://khelren.itch.io/dominion)*
 
-**Icones** trouvées sur freepik.
-
-**Images** www.pexels.com
+**Icones** trouvées sur flaticon.
 
 &nbsp;
 
 &nbsp;
-# PasiondelasPasiones-FoundyVTT
+
