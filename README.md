@@ -43,7 +43,7 @@ On peut clic sur l'oeil à côté du livret pour consulter son contenu. On peut 
 On peut également consulter toutes les étapes d'une création de personnage ou au kit de découverte grâce aux journaux.
 
 
-N'hésitez pas à soutenir cet excellent jeu ! Vous pouvez [mettre 5 étoiles, l'acheter](https://khelren.itch.io/pasion](https://khelren.itch.io/dominion) ou [offrir un café à Khelren](https://ko-fi.com/khelren)
+N'hésitez pas à soutenir cet excellent jeu ! Vous pouvez [mettre 5 étoiles, l'acheter](https://khelren.itch.io/dominion) ou [offrir un café à Khelren](https://ko-fi.com/khelren)
 
 
 ## Installation
@@ -72,7 +72,7 @@ Il est nécessaire d'avoir installé le système [Powered by the Apocalypse d'As
 
 ## Licenses 
 
-**Contenu** : Module fanmade. Les textes sont repris de *[Dominion : Jeux de pouvoir et Maisons nobles](https://khelren.itch.io/dominion)](https://khelren.itch.io/dominion)* par [Khelren](https://khelren.itch.io/) avec son accord. Vous pouvez acheter *[Dominion : Jeux de pouvoir et Maisons nobles](https://khelren.itch.io/dominion)](https://khelren.itch.io/dominion)*
+**Contenu** : Module fanmade. Les textes sont repris de *[Dominion : Jeux de pouvoir et Maisons nobles](https://khelren.itch.io/dominion)* par [Khelren](https://khelren.itch.io/) avec son accord. Vous pouvez acheter *[Dominion : Jeux de pouvoir et Maisons nobles](https://khelren.itch.io/dominion)*
 
 **Icones** trouvées sur flaticon.
 
